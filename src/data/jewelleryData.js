@@ -84,7 +84,6 @@
         { src: '/bangles/ba11.png', name: 'Classic Gold' },
         { src: '/bangles/ba12.png', name: 'Mixed Metal' },
         { src: '/bangles/ba13.png', name: 'Hammered Shine' },
-        { src: '/bangles/ba15.png', name: 'Sleek Mirror' },
       ],
     },
     {
